@@ -9,10 +9,6 @@ public class Prof {
 
     public String getSubject() {
         return subject;
- }
- 
-    public void setName(String name) {
-        this.name = name;
     }
     
     public String getName() {
